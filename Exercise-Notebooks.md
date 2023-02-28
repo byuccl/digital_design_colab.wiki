@@ -1,4 +1,4 @@
-Exercise Notebooks are designed to introduce new digital design and circuit concepts at a level that a beginner could understand through diagrams and explanations as well as questions to test the readers understanding of the concepts taught in the notebook. The types of questions include:
+Exercise Notebooks are designed to introduce new digital design and circuit concepts at a level that a beginner could understand through diagrams and explanations as well as provide questions to test the readers understanding of the concepts taught in the notebook. The types of questions include:
   - interactive truth tables
   - free-response questions
   - multiple choice questions
