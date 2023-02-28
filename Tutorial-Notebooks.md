@@ -1,3 +1,0 @@
-Tutorial Notebooks are designed to introduce specific tools and techniques that are used throughout the Exercise and Lab notebooks. They are meant to make it easier to understand the Exercise and Lab notebooks, and to help build skills navigating and using Google Colab and the tools that we've provided.
-
-A full list of the Tutorial notebooks and links to their associated Google Colab notebook can be found [here](https://github.com/byuccl/digital_design_colab2/tree/master/Tutorials#readme).
