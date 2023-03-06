@@ -9,6 +9,37 @@ How to use bash/how the file system works<br>
 Use VS Code to write verilog and then copy it into notebooks<br>
 How Verilator works<br>
 
+## Planned Layout:<br>
+Notebook OVERVIEW<br>
+Lab overview (optional)<br>
+Lesson1<br>
+Lesson2<br>
+lesson3(optional)<br>
+Lab: Xdc files<br>
+Lab: Logic<br>
+binary/hex<br>
+VScode OVERVIEW(optional)<br>
+Bash OVERVIEW(optional)<br>
+Assign ops<br>
+Lab: Dataflow sv<br>
+2s comp <br>
+addition/sub<br>
+Verilator OVERVIEW(optional)<br>
+always_comb<br>
+Lab: Arithmetic<br>
+luts/mux<br>
+Lab: Seven Seg<br>
+Flip Flop<br>
+Registers<br>
+Sequential logic<br>
+Always_ff<br>
+Lab: Stopwatch<br>
+Timing<br>
+State Graph<br>
+State machine<br>
+Lab: State machine<br>
+
+
 ## Teaching Concepts Notebooks
 
 How to use The Notebook<br>
