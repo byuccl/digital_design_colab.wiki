@@ -1,80 +1,41 @@
-
-## Tutorial Notebooks<br>
-
-How the notebooks and individual cells work<br>
-How to make a copy of the notebook in their own drive so they can save edits<br>
-How to use simulation tools and the Nelson Code block<br>
-How to download/use toolchain/overview of the Toolchain. <br>
-How to use bash/how the file system works<br>
-Use VS Code to write verilog and then copy it into notebooks<br>
-How Verilator works<br>
-
 ## Planned Layout:<br>
-Notebook OVERVIEW<br>
-Lab overview (optional)<br>
-Lesson1<br>
-Lesson2<br>
-lesson3(optional)<br>
-Lab: Xdc files<br>
-Lab: Logic<br>
-binary/hex<br>
-VScode OVERVIEW(optional)<br>
-Bash OVERVIEW(optional)<br>
-Assign ops<br>
-Lab: Dataflow sv<br>
-2s comp <br>
-addition/sub<br>
-Verilator OVERVIEW(optional)<br>
-always_comb<br>
-Lab: Arithmetic<br>
-luts/mux<br>
-Lab: Seven Seg<br>
-Flip Flop<br>
-Registers<br>
-Sequential logic<br>
-Always_ff<br>
-Lab: Stopwatch<br>
-Timing<br>
-State Graph<br>
-State machine<br>
-Lab: State machine<br>
+Notebook Functionality [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Tutorials/notebook_functionality/notebook_functionality.ipynb)<br>
+Intro Lab: Labs Overview [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/labs_overview/labs_overview.ipynb)<br>
 
 
-## Teaching Concepts Notebooks
-
-How to use The Notebook<br>
-Binary, Oct, Hex<br>
-Two's Complement and Sign Magnitude<br>
-**Lab** - Basic System Verilog assign statements<br>
-
-
-Boolean Algebra basics + Truth Tables<br>
-Gates<br>
-**Lab** - XDC File<br>
-**Lab** - Built in Gates/Introduction to FPGA<br>
+Lesson 1: Boolean Algebra [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/boolean_algebra/boolean_algebra.ipynb)<br>
+Lesson 2: Logic Gates [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/gates/gates.ipynb)<br>
+Lesson 3: Karnaugh Maps [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/karnaugh_maps/karnaugh_maps.ipynb)(optional)<br>
+Intro Lab: XDC Files [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/xdc_lab/xdc_lab.ipynb)<br>
+Lab 1 Logic Gates [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/gates_lab/gates_lab.ipynb)<br>
 
 
-Always_comb<br>
-Optional - Karnaugh Maps<br>
-**Lab** - DataFlow Lab<br>
+Lesson 4: Binary and Hexadecimal [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/binary_hex/binary_hex.ipynb)<br>
+Verilog With VS Code [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Tutorials/verilog_with_vs_code/verilog_with_vs_code.ipynb)(optional)<br>
+Bash File System [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Tutorials/bash_file_system/bash_file_system.ipynb)(optional)<br>
+Lesson 8: Assign Operators [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/assign_operators/assign_operators.ipynb)<br>
+Lab 2: Dataflow System Verilog (after Lesson 9): [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/dataflow_lab/dataflow_lab.ipynb)<br>
 
 
-The Ripple Adder<br>
-**Lab** - Arithmetic Lab<br>
+Lesson 5: Twos Compliment [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/twos_compliment/twos_compliment.ipynb) <br>
+Lesson 6: Addition and Subtraction<br>
+Verilator Overview [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Tutorials/verilator_overview/verilator_overview.ipynb)(optional)<br>
+Lesson 9: Always_comb Blocks [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/always_comb/always_comb.ipynb)<br>
+Lab 3: Arithmetic [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/arithmetic_lab/arithmetic_lab.ipynb)<br>
 
 
-Mux + LUT<br>
-**Lab** - Seven Segment Lab<br>
+Lesson 7: Luts And Mux [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/luts_and_mux/luts_and_mux.ipynb)<br>
+Lab 4: Seven Segment Display [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/seven_segment_lab/seven_segment_lab.ipynb)<br>
 
 
-Latches and Flip Flops<br>
-Always_ff<br>
-Registers<br>
-Gate Timing Problems<br>
-**Lab** - Stopwatch Lab<br>
+Lesson 10: Flip Flops [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/flip_flops/flip_flops.ipynb)<br>
+Lesson 11: Registers [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/registers/registers.ipynb)<br>
+Lesson 12: Sequential Logic [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/sequential_logic/sequential_logic.ipynb)<br>
+Lesson 13: Always_ff Blocks [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/always_ff/always_ff.ipynb)<br>
+Lab 5: Stopwatch [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/stopwatch_lab/stopwatch_lab.ipynb)<br>
 
 
-Sequential Circuits<br>
-State Graphs<br>
-State Machines<br>
-**Lab** - SM<br>
+Lesson 14: Timing Diagrams [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/timing_diagrams/timing_diagrams.ipynb)<br>
+Lesson 15: State Graphs [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/state_graphs/state_graphs.ipynb)<br>
+Lesson 16: State Machines [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Exercises/state_machines/state_machines.ipynb)<br>
+Lab 6: State Machines [![colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byuccl/digital_design_colab2/blob/master/Labs/state_machine_lab/state_machine_lab.ipynb)<br>
