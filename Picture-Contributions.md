@@ -1,84 +1,125 @@
-Binary and Hexadecimal Lesson: 
+### Binary and Hexadecimal Lesson: 
 
-* hex_table.png
-* hex_table2.jpg
+hex_table.png
 
-Flip Flops Lesson:
+hex_table2.jpg
 
-* gated_d_latch.png
-* gated_sr_latch.svg
-* GatesSRTiming.png
-* latch_progression.png
-* latch.png
-* maser_slave.png
-* sr_latch.svg
+### Flip Flops Lesson:
 
-Logic Gates Lesson:
+sr_latch.svg
 
-* andgate.png
-* circuit_1.png
-* circuit_2.png
-* circuit_3.png
-* example_circuit.png
-* nandgate.png
-* norgate.png
-* notgate.png
-* orgate.png
-* xnorgate.png
-* xorgate.png
+Nelson, Brent. _Figure 15.2: Setting an SR Latch_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 150.
 
-Luts and Mux Lesson:
+gated_sr_latch.svg
 
-* 2:1Mux.png
-* 4:1-2:1.png
-* 4:1Mux.png
-* AND_GATE_MUX.png
-* Lut.png
-* NOR_Gate_MUX.png
+gated_d_latch.png
 
-Registers Lesson:
+latch.png
 
-* Circuit1.png
-* count_circuit.png
-* count_diagram.png
-* four_bit_clearable_upcounter_timetable.png
-* four_bit_clearable_upcounter.png
-* GatesSRTiming.png
-* register.png
-* sr_latch_diagram.png
-* sr_latch_timetable.png
-* tempRegister.jpg
-* timing_diagram1.png
+master_slave.png
 
-State Machines Lesson:
+GatesSRTiming.png
 
-* StateGrapeTypes.drawio.svg
-* state_graph_a.drawio.svg
-* state_machine.drawio.svg
-* washing_machine.drawio.svg
+### Logic Gates Lesson:
 
-Logic Gates Lab:
+andgate.png
 
-* and_gate.png
-* assignment_circuit.png
-* example_circuit.png
+orgate.png
 
-F4pga Tutorial:
+notgate.png
+
+norgate.png
+
+nandgate.png
+
+xorgate.png
+
+xnorgate.png
+
+example_circuit.png
+
+circuit_1.png
+
+circuit_2.png
+
+circuit_3.png
+
+### Luts and Mux Lesson:
+
+2:1Mux.png
+
+4:1Mux.png
+
+4:1-2:1.png
+
+AND_GATE_MUX.png
+
+NOR_Gate_MUX.png
+
+Lut.png
+
+### Registers Lesson:
+
+Nelson, Brent. _Figure 16.4: A 1-Bit Loadable Register_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 174.
+
+Circuit1.png
+
+timing_diagram1.png
+
+count_circuit.png
+
+count_diagram.png
+
+Nelson, Brent. _Figure 16.7: A 4-Bit Clearable, Up Counter_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 175.
+
+Ricks, Tyler. Timing Diagram for 4-Bit Clearable Up Counter. June 2023. 
+
+Nelson, Brent. _Figure 15.7: Gated D Latch_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154.
+
+Nelson, Brent. Timing Diagram for Gated D Latch. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 169.
+
+GatesSRTiming.png
+
+tempRegister.jpg
+
+### State Machines Lesson:
+
+state_machine.drawio.svg
+
+washing_machine.drawio.svg
+
+StateGrapeTypes.drawio.svg
+
+state_graph_a.drawio.svg
+
+### Logic Gates Lab:
+
+and_gate.png
+
+example_circuit.png
+
+assignment_circuit.png
+
+### F4pga Tutorial:
 
 * fpga_flow.png
 
-Simulation Tools Tutorial:
+### Simulation Tools Tutorial:
 
-* SimWorkSpace.jpg
-* SimWorkSpace.png
+SimWorkSpace.png
 
-Verilator Overview Tutorial:
+SimWorkSpace.jpg
 
-* error.png
-* testbench.png
-* verilator_logo.png
-* wavedrom.png
+### Verilator Overview Tutorial:
 
-Verilog with VS Code Tutorial:
+verilator_logo.png
 
-* extensions.png
+error.png
+
+wavedrom.png
+
+testbench.png
+
+### Verilog with VS Code Tutorial:
+
+extensions.png
