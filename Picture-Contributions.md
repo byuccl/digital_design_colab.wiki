@@ -102,7 +102,7 @@ assignment_circuit.png
 
 ### F4pga Tutorial:
 
-* fpga_flow.png
+fpga_flow.png
 
 ### Simulation Tools Tutorial:
 
