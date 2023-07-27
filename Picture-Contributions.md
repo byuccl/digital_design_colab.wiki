@@ -85,8 +85,8 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| SimWorkSpace.png |
-| SimWorkSpace.jpg |
+| SimWorkSpace.png | Screenshot from Adam Shaeffer |
+| SimWorkSpace.jpg | Not used, screenshor from Zachary Driskill |
 
 ## Verilator Overview Tutorial:
 
