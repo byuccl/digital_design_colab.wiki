@@ -1,10 +1,10 @@
-### Binary and Hexadecimal Lesson: 
+## Binary and Hexadecimal Lesson: 
 | Image Name | Reference |
 | ---------- | --------- |
 | hex_table.png | |
 | hex_table2.jpg | |
 
-### Flip Flops Lesson:
+## Flip Flops Lesson:
 
 | Image Name | Reference |
 | ---------- | --------- |
@@ -16,7 +16,7 @@
 | master_slave.png |
 | GatesSRTiming.png |
 
-### Logic Gates Lesson:
+## Logic Gates Lesson:
 
 | Image Name | Reference |
 | ---------- | --------- |
@@ -32,7 +32,7 @@
 | circuit_2.png |
 | circuit_3.png |
 
-### Luts and Mux Lesson:
+## Luts and Mux Lesson:
 
 | Image Name | Reference |
 | ---------- | --------- |
@@ -42,7 +42,7 @@
 | AND_GATE_MUX.png |
 | NOR_Gate_MUX.png |
 | Lut.png |
-### Registers Lesson:
+## Registers Lesson:
 
 | Image Name | Reference |
 | ---------- | --------- |
@@ -58,7 +58,7 @@
 | GatesSRTiming.png |
 | tempRegister.jpg |
 
-### State Machines Lesson:
+## State Machines Lesson:
 
 | Image Name | Reference |
 | ---------- | --------- |
@@ -67,7 +67,7 @@
 | StateGrapeTypes.drawio.svg |
 | state_graph_a.drawio.svg |
 
-### Logic Gates Lab:
+## Logic Gates Lab:
 
 | Image Name | Reference |
 | ---------- | --------- |
@@ -75,20 +75,20 @@
 | example_circuit.png |
 | assignment_circuit.png |
 
-### F4pga Tutorial:
+## F4pga Tutorial:
 
 | Image Name | Reference |
 | ---------- | --------- |
 | fpga_flow.png |
 
-### Simulation Tools Tutorial:
+## Simulation Tools Tutorial:
 
 | Image Name | Reference |
 | ---------- | --------- |
 | SimWorkSpace.png |
 | SimWorkSpace.jpg |
 
-### Verilator Overview Tutorial:
+## Verilator Overview Tutorial:
 
 | Image Name | Reference |
 | ---------- | --------- |
@@ -96,7 +96,7 @@
 | error.png |
 | wavedrom.png |
 | testbench.png |
-### Verilog with VS Code Tutorial:
+## Verilog with VS Code Tutorial:
 
 | Image Name | Reference |
 | ---------- | --------- |
