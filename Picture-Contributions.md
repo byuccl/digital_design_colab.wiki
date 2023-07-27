@@ -12,8 +12,8 @@
 | latch_progresesion.png | Nelson, Brent. _Figure 15.2: Setting an SR Latch_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 150. |
 | gated_sr_latch.svg |
 | gated_d_latch.png |
-| latch.png |
-| master_slave.png |
+| latch.png | Nelson, Brent. _Figure 15.7b. Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154. |
+| master_slave.png | Nelson, Brent. _Figure 15.12. Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 156. |
 | GatesSRTiming.png |
 
 ## Logic Gates Lesson:
