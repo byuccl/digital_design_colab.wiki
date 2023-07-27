@@ -9,12 +9,12 @@
 | Image Name | Reference |
 | ---------- | --------- |
 | sr_latch.svg |
-| latch_progresesion.png | Nelson, Brent. _Figure 15.2: Setting an SR Latch_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 150. |
+| latch_progresesion.png | Nelson, Brent. _Figure 15.2, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 150. |
 | gated_sr_latch.svg |
 | gated_d_latch.png |
-| latch.png | Nelson, Brent. _Figure 15.7b. Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154. |
-| master_slave.png | Nelson, Brent. _Figure 15.12. Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 156. |
-| GatesSRTiming.png |
+| latch.png | Nelson, Brent. _Figure 15.7b, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154. |
+| master_slave.png | Nelson, Brent. _Figure 15.12, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 156. |
+| GatesSRTiming.png | Not used, comes form page 151 of Brent Nelson's book (v2.0) | 
 
 ## Logic Gates Lesson:
 
@@ -46,17 +46,17 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| register.png | Nelson, Brent. _Figure 16.4: A 1-Bit Loadable Register_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 174.|
-| Circuit1.png |
-| timing_diagram1.png |
-| count_circuit.png |
-| count_diagram.png |
-| four_bit_clearable_upcounter.png | Nelson, Brent. _Figure 16.7: A 4-Bit Clearable, Up Counter_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 175. |
+| register.png | Nelson, Brent. _Figure 16.4, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 174. |
+| Circuit1.png | Nelson, Brent. _Figure 13.9a, Designing Digital Systems With SystemVerilog (v2.0)_, by Brent Nelson,  2021, p. 134. |
+| timing_diagram1.png | Nelson, Brent. _Figure 13.9b, Designing Digital Systems With SystemVerilog (v2.0)_, by Brent Nelson,  2021, p. 134. |
+| count_circuit.png | Created by Zachary Driskill with Google Draw |
+| count_diagram.png | Created by Zachary Driskill with Wavedrom |
+| four_bit_clearable_upcounter.png | Nelson, Brent. _Figure 16.7, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 175. |
 | four_bit_clearable_upcounter_timetable.png | Ricks, Tyler. Timing Diagram for 4-Bit Clearable Up Counter. June 2023. |
-| sr_latch_diagram.png| Nelson, Brent. _Figure 15.7: Gated D Latch_. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154. |
-| sr_latch_timetable.png | Nelson, Brent. Timing Diagram for Gated D Latch. _Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 169. |
-| GatesSRTiming.png |
-| tempRegister.jpg |
+| sr_latch_diagram.png| Nelson, Brent. _Figure 15.7, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154. |
+| sr_latch_timetable.png | Nelson, Brent. _Timing Diagram for Gated D Latch, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 169. |
+| GatesSRTiming.png | Not used, comes form page 151 of Brent Nelson's book (v2.0) |
+| tempRegister.jpg | Not used, created by Weston Smith |
 
 ## State Machines Lesson:
 
