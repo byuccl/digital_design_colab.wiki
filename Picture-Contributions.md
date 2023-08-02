@@ -2,7 +2,7 @@
 | Image Name | Reference |
 | ---------- | --------- |
 | hex_table.png | [link](https://remy.parkland.edu/~smauney/csc130/base_16.shtml) |
-| hex_table2.jpg | not used [link](https://www.oreilly.com/library/view/ip-routing-on/9780133846751/app01.html) |
+| hex_table2.jpg | not used ([link](https://www.oreilly.com/library/view/ip-routing-on/9780133846751/app01.html)) |
 
 ## Flip Flops Lesson:
 
@@ -14,7 +14,7 @@
 | gated_d_latch.png |
 | latch.png | Nelson, Brent. _Figure 15.7b, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154. |
 | master_slave.png | Nelson, Brent. _Figure 15.12, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 156. |
-| GatesSRTiming.png | Not used, comes form page 151 of Brent Nelson's book (v2.0) | 
+| GatesSRTiming.png | Not used (comes form page 151 of Brent Nelson's book (v2.0)) | 
 
 ## Logic Gates Lesson:
 
@@ -56,7 +56,7 @@
 | sr_latch_diagram.png| Nelson, Brent. _Figure 15.7, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 154. |
 | sr_latch_timetable.png | Nelson, Brent. _Timing Diagram for Gated D Latch, Designing Digital Systems With SystemVerilog (v2.1)_, by Brent Nelson,  2021, p. 169. |
 | GatesSRTiming.png | Not used, comes form page 151 of Brent Nelson's book (v2.0) |
-| tempRegister.jpg | Not used, created by Weston Smith |
+| tempRegister.jpg | Not used (created by Weston Smith) |
 
 ## State Machines Lesson:
 
@@ -86,7 +86,7 @@
 | Image Name | Reference |
 | ---------- | --------- |
 | SimWorkSpace.png | Screenshot from Adam Shaeffer |
-| SimWorkSpace.jpg | Not used, screenshor from Zachary Driskill |
+| SimWorkSpace.jpg | Not used (screenshot from Zachary Driskill) |
 
 ## Verilator Overview Tutorial:
 
