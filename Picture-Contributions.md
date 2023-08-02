@@ -27,10 +27,10 @@
 | nandgate.png | [link](https://lalacomputersci.wordpress.com/nand-gate/) |
 | xorgate.png | [link](https://lalacomputersci.wordpress.com/xor-gate/) |
 | xnorgate.png | [link](https://upload.wikimedia.org/wikipedia/commons/3/35/Xnor-gate-en.svg) |
-| example_circuit.png | made by Zachary Driskill at circuit-diagram.org |
+| example_circuit.png | created by Zachary Driskill at circuit-diagram.org |
 | circuit_1.png | [link](https://www.allaboutcircuits.com/textbook/digital/chpt-7/circuit-simplification-examples/) |
-| circuit_2.png | made by Zachary Driskill at circuit-diagram.org |
-| circuit_3.png | made by Zachary Driskill at circuit-diagram.org |
+| circuit_2.png | created by Zachary Driskill at circuit-diagram.org |
+| circuit_3.png | created by Zachary Driskill at circuit-diagram.org |
 
 ## Luts and Mux Lesson:
 
