@@ -20,17 +20,17 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| andgate.png |
-| orgate.png |
-| notgate.png |
-| norgate.png |
-| nandgate.png |
-| xorgate.png |
-| xnorgate.png |
-| example_circuit.png |
-| circuit_1.png |
-| circuit_2.png |
-| circuit_3.png |
+| andgate.png | [link](https://lalacomputersci.wordpress.com/and-gate/) |
+| orgate.png | [link](https://lalacomputersci.wordpress.com/or-gate/) |
+| notgate.png | [link](https://lalacomputersci.wordpress.com/not-gate/) |
+| norgate.png | [link](https://lalacomputersci.wordpress.com/nor-gate/) |
+| nandgate.png | [link](https://lalacomputersci.wordpress.com/nand-gate/) |
+| xorgate.png | [link](https://lalacomputersci.wordpress.com/xor-gate/) |
+| xnorgate.png | [link](https://upload.wikimedia.org/wikipedia/commons/3/35/Xnor-gate-en.svg) |
+| example_circuit.png | made by Zachary Driskill at circuit-diagram.org |
+| circuit_1.png | [link](https://www.allaboutcircuits.com/textbook/digital/chpt-7/circuit-simplification-examples/) |
+| circuit_2.png | made by Zachary Driskill at circuit-diagram.org |
+| circuit_3.png | made by Zachary Driskill at circuit-diagram.org |
 
 ## Luts and Mux Lesson:
 
