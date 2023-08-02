@@ -1,8 +1,8 @@
 ## Binary and Hexadecimal Lesson: 
 | Image Name | Reference |
 | ---------- | --------- |
-| hex_table.png | |
-| hex_table2.jpg | |
+| hex_table.png | https://remy.parkland.edu/~smauney/csc130/base_16.shtml |
+| hex_table2.jpg | not used (https://www.oreilly.com/library/view/ip-routing-on/9780133846751/app01.html) |
 
 ## Flip Flops Lesson:
 
