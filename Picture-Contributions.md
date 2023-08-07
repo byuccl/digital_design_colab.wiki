@@ -36,12 +36,12 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| 2:1Mux.png |
-| 4:1Mux.png |
-| 4:1-2:1.png |
-| AND_GATE_MUX.png |
-| NOR_Gate_MUX.png |
-| Lut.png |
+| 2:1Mux.png | [link](https://commons.wikimedia.org/wiki/File:Multiplexer.png) |
+| 4:1Mux.png | [link](https://cs.nyu.edu/~gottlieb/courses/2000s/2007-08-fall/arch/lectures/lecture-03)
+| 4:1-2:1.png | [link](https://www.researchgate.net/figure/4-1-MUX-using-2-1-MUXes-a-Abstract-diagram-b-QCA-Implementation_fig1_353740881)
+| AND_GATE_MUX.png | [link](http://vlsiinterviewquestions.org/wp-content/uploads/2012/04/and_using_2to1_mux.jpg)
+| NOR_Gate_MUX.png | [link](http://vlsiinterviewquestions.org/wp-content/uploads/2012/04/nor_using_2to1_mux.jpg)
+| Lut.png | [link](https://www.researchgate.net/figure/The-structure-of-a-LUT_fig3_322680101) |
 ## Registers Lesson:
 
 | Image Name | Reference |
