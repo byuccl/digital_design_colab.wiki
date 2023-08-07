@@ -100,4 +100,4 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| extensions.png |
+| extensions.png | https://www.veripool.org/verilator/ |
