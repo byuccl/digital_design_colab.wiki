@@ -67,6 +67,15 @@
 | StateGrapeTypes.drawio.svg | Created by Weston Smith on draw.io |
 | state_graph_a.drawio.svg | Created by Weston Smith on draw.io |
 
+## Arithmetic Lab:
+
+| Image Name | Reference |
+| ---------- | --------- |
+| add8.png |
+|adder.png |
+| lab_top.png |
+
+
 ## Logic Gates Lab:
 
 | Image Name | Reference |
@@ -74,6 +83,14 @@
 | and_gate.png | [link](https://lalacomputersci.wordpress.com/and-gate/) |
 | example_circuit.png | created by Zachary Driskill at circuit-diagram.org |
 | assignment_circuit.png | created by Zachary Driskill at circuit-diagram.org |
+
+## Stopwatch Lab:
+
+| Image Name | Reference |
+| ---------- | --------- |
+| mod_counter.png |
+| stopwatch_module.jpg |
+
 
 ## F4pga Tutorial:
 
