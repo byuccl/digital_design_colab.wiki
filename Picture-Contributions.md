@@ -92,7 +92,7 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| verilator_logo.png | https://www.veripool.org/verilator/ |
+| verilator_logo.png | [link](https://www.veripool.org/verilator/) |
 | error.png | screenshot from Zachary Driskill |
 | wavedrom.png | screenshot from Zachary Driskill |
 | testbench.png | screenshot from Zachary Driskill |
@@ -100,4 +100,4 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| extensions.png | https://www.veripool.org/verilator/ |
+| extensions.png | screenshot from Zachary Driskill |
