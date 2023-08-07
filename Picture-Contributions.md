@@ -71,9 +71,9 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| and_gate.png |
-| example_circuit.png |
-| assignment_circuit.png |
+| and_gate.png | [link](https://lalacomputersci.wordpress.com/and-gate/) |
+| example_circuit.png | created by Zachary Driskill at circuit-diagram.org |
+| assignment_circuit.png | created by Zachary Driskill at circuit-diagram.org |
 
 ## F4pga Tutorial:
 
