@@ -71,9 +71,9 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| add8.png |
-|adder.png |
-| lab_top.png |
+|adder.png | Created by Weston Smith with Visual Paradigm Online Free |
+| add8.png | [link](https://ecen220wiki.groups.et.byu.net/labs/lab-04/) |
+| lab_top.png | [link](https://ecen220wiki.groups.et.byu.net/labs/lab-04/) |
 
 
 ## Logic Gates Lab:
@@ -88,8 +88,8 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| mod_counter.png |
-| stopwatch_module.jpg |
+| mod_counter.png | [link](https://ecen220wiki.groups.et.byu.net/labs/lab-07/) |
+| stopwatch_module.jpg | [link](https://ecen220wiki.groups.et.byu.net/labs/lab-07/)
 
 
 ## F4pga Tutorial:
