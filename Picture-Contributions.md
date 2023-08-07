@@ -62,10 +62,10 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| state_machine.drawio.svg |
-| washing_machine.drawio.svg |
-| StateGrapeTypes.drawio.svg |
-| state_graph_a.drawio.svg |
+| state_machine.drawio.svg | Created by Weston Smith on draw.io |
+| washing_machine.drawio.svg | Created by Weston Smith on draw.io |
+| StateGrapeTypes.drawio.svg | Created by Weston Smith on draw.io |
+| state_graph_a.drawio.svg | Created by Weston Smith on draw.io |
 
 ## Logic Gates Lab:
 
@@ -79,7 +79,7 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| fpga_flow.png |
+| fpga_flow.png | Created by Zachary Driskill on Google Draw |
 
 ## Simulation Tools Tutorial:
 
