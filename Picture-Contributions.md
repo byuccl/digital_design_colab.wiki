@@ -92,10 +92,10 @@
 
 | Image Name | Reference |
 | ---------- | --------- |
-| verilator_logo.png |
-| error.png |
-| wavedrom.png |
-| testbench.png |
+| verilator_logo.png | https://www.veripool.org/verilator/ |
+| error.png | screenshot from Zachary Driskill |
+| wavedrom.png | screenshot from Zachary Driskill |
+| testbench.png | screenshot from Zachary Driskill |
 ## Verilog with VS Code Tutorial:
 
 | Image Name | Reference |
