@@ -22,3 +22,6 @@ The final section of each lab is installing and running the F4PGA toolchain. F4P
 
 ### Tutorials
 Most of the tutorial notebooks are just markdown text that explain how to run the notebooks. The XDC file tutorial functions similarly to the lab but does not use the simulation workspace to write code. The simulation workspace tutorial is also similar to the labs but does not use the F4PGA tool-chain to prepare a design to run on hardware. The bash file system tutorial uses a question system similar to the learning exercise notebooks. 
+
+### Questions
+If there are any questions or concerns about contributing to the notebooks or how parts of it work, please email Zachary Driskill zd227@byu.edu or Weston Smith wms29@byu.edu
