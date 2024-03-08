@@ -31,6 +31,8 @@ If there are any questions or concerns about contributing to the notebooks or ho
 ### creating frq file
 
 create a .frq python file. Write a frquestions dictionary with the keys as the questions, and each key is a list of 3 [the question, the answer, the question's number]. Also create a get_data function that will return this dictionary. An example is provided below:
+
+'''python
 The dictionary that holds the questions and the answers.
 Answers can be String or Int type. This does change the function used to create the grid object as shown
 The key is Q + Question Index. 
@@ -66,7 +68,7 @@ frquestions = {
 
 def get_data():
     return frquestions
-
+'''
 ### creating the collab
 Go to this link and do the following: [create_lesson](https://colab.research.google.com/drive/1-xXACuJu-tBaSNXSyMjTQTLGBVAZnT_K?usp=sharing)
 - Upload the frq file into the collab.
