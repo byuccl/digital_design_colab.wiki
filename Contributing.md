@@ -25,3 +25,50 @@ Most of the tutorial notebooks are just markdown text that explain how to run th
 
 ### Questions
 If there are any questions or concerns about contributing to the notebooks or how parts of it work, please email Zachary Driskill zd227@byu.edu or Weston Smith wms29@byu.edu
+
+## How To create a lesson
+
+### creating frq file
+
+create a .frq python file. Write a frquestions dictionary with the keys as the questions, and each key is a list of 3 [the question, the answer, the question's number]. Also create a get_data function that will return this dictionary. An example is provided below:
+The dictionary that holds the questions and the answers.
+Answers can be String or Int type. This does change the function used to create the grid object as shown
+The key is Q + Question Index. 
+"""
+frquestions = {
+    "Q1": ["What is `1001` + `0110` in Binary? (Its unsigned)", 1111, "Question 1"],
+    "Q2": ["What is `0111` + `0011` in Binary? (Its unsigned)", 1010, "Question 2"],
+    "Q3": [
+        "What is `1010101`+0101101` in Binary? (Its unsigned)",
+        10000010,
+        "Question 3",
+    ],
+    "Q4": [
+        "What is the value of `1111` + `0100`? (Put 9999 for overflow)",
+        9999,
+        "Question 4",
+    ],
+    "Q5": [
+        "What is the value of `1010` + `0111`? (Put 9999 for overflow)",
+        9999,
+        "Question 5",
+    ],
+    "Q6": ["What is `1001` + `0110` in Binary? (2's complement)", 1111, "Question 6"],
+    "Q7": ["What is `0111` + `0011` in Binary? (2's complement)", 1010, "Question 7"],
+    "Q8": [
+        "What is `1010101`+0101010` in Binary? (2's complement)",
+        1111111,
+        "Question 8",
+    ],
+    "Q9": ["What is `1100` - `1001` in Binary? (2's complement)", 11, "Question 9"],
+    "Q10": ["What is `0111` - `0011` in Binary? (2's complement)", 100, "Question 10"],
+}
+
+def get_data():
+    return frquestions
+
+### creating the collab
+Go to this link and do the following: [create_lesson](https://colab.research.google.com/drive/1-xXACuJu-tBaSNXSyMjTQTLGBVAZnT_K?usp=sharing)
+- Upload the frq file into the collab.
+- edit the cells, add necessary text, and import the correct files to make your lesson. 
+- save the collab and after review, commit the changes into the repo. 
