@@ -28,9 +28,9 @@ If there are any questions or concerns about contributing to the notebooks or ho
 
 ## How To create a lesson
 
-### creating frq file
+### creating the lesson's python file
 
-create a .frq python file. Write a frquestions dictionary with the keys as the questions, and each key is a list of 3 [the question, the answer, the question's number]. Also create a get_data function that will return this dictionary. An example is provided below:
+create a python file. Write a frquestions dictionary with the keys as the questions, and each key is a list of 3 [the question, the answer, the question's number]. Also create a get_data function that will return this dictionary. An example is provided below:
 
 ```python
 The dictionary that holds the questions and the answers.
