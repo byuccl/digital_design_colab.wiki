@@ -30,7 +30,7 @@ If there are any questions or concerns about contributing to the notebooks or ho
 
 
 ### creating the collab
-Go to this link and do the following: [create_lesson](https://colab.research.google.com/drive/1-xXACuJu-tBaSNXSyMjTQTLGBVAZnT_K?usp=sharing)
-- Upload the frq file into the collab.
-- edit the cells, add necessary text, and import the correct files to make your lesson. 
-- save the collab and after review, commit the changes into the repo. 
+
+-Create a branch in the repository for creating the lesson
+-Go to tutorials/create_lesson and follow the steps in the your_lesson file.
+-After copying the folder into exercises and creating your own lesson, create a pull request to merge this branch with master. Make sure that you made your changes in the copied folder under exercises and not the tutorial folder. 
