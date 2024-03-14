@@ -31,6 +31,6 @@ If there are any questions or concerns about contributing to the notebooks or ho
 
 ### creating the collab
 
--Create a branch in the repository for creating the lesson
--Go to tutorials/create_lesson and follow the steps in the your_lesson file.
--After copying the folder into exercises and creating your own lesson, create a pull request to merge this branch with master. Make sure that you made your changes in the copied folder under exercises and not the tutorial folder. 
+####-Create a branch in the repository for creating the lesson
+####-Go to tutorials/create_lesson and follow the steps in the your_lesson file.
+####-After copying the folder into exercises and creating your own lesson, create a pull request to merge this branch with master. Make sure that you made your changes in the copied folder under exercises and not the tutorial folder. 
