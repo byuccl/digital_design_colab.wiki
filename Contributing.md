@@ -26,13 +26,14 @@ Most of the tutorial notebooks are just markdown text that explain how to run th
 ### Questions
 If there are any questions or concerns about contributing to the notebooks or how parts of it work, please email Zachary Driskill zd227@byu.edu or Weston Smith wms29@byu.edu
 
-## How To create a lesson
+## How To create a Lesson/Lab
 
 
-### creating the collab
+### Creating the Google Colab
+There are templates to help create either or both a lab or lesson, and below are the instructions on how to access them and create the desired format. 
 
--Create a branch in the repository for creating the lesson
+Create a branch in the repository for creating the Lesson/Lab
 
--Go to tutorials/create_lesson and follow the steps in the your_lesson file.
+Go to the Tutorial file location, and select either the Lesson or Lab Template, and follow the steps and make adjustments depending on your needs. You can also view how these templates act in a Google Colab by clicking the link. 
 
--After copying the folder into exercises and creating your own lesson, create a pull request to merge this branch with master. Make sure that you made your changes in the copied folder under exercises and not the tutorial folder. 
+After copying the folder into exercises or labs and creating your own lesson/lab, create a pull request to merge this branch with master. Make sure that you made your changes in the copied folder under exercises and not the the actual template files listed under the Tutorial Folder
